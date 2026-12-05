@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download – ASW MEDICARE PRO</title>
+<meta name="robots" content="index,follow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="favicon.svg" alt="">ASW MEDICARE PRO</a>
+  <nav class="nav">
+    <a class="hide-s" href="index.html#features">Features</a>
+    <a class="hide-s" href="index.html#pricing">Prices</a>
+    <a href="buy.html">Buy licence</a>
+    <a class="btn gold" href="trial.html" style="min-height:40px;padding:6px 16px">Free trial</a>
+  </nav>
+</div></header>
+<section class="page-head"><div class="wrap"><h1>Download ASW MEDICARE PRO</h1><p>Thank you. Choose the installer that matches your Windows. Your 15-day trial starts the first time you open the app.</p></div></section>
+
+<style>.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.dl .form{text-align:center}.dl .big{font:800 30px Figtree,sans-serif;color:var(--teal2);margin:4px 0 6px}
+.how{max-width:820px}.how li{margin:6px 0}
+@media(max-width:700px){.dl{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band"><div class="wrap">
+  <p id="hi" class="okbox" style="display:none"></p>
+  <div class="dl">
+    <div class="form"><h3>Most computers</h3><div class="big">64-bit</div><p class="mute small">Windows 10 / 11, 64-bit</p><a class="btn teal" id="d64" href="#">Download 64-bit</a></div>
+    <div class="form"><h3>Older computers</h3><div class="big">32-bit</div><p class="mute small">Windows 10, 32-bit</p><a class="btn ghost" id="d32" href="#" style="color:var(--teal)">Download 32-bit</a></div>
+  </div>
+  <div class="how" style="margin-top:34px">
+    <h2 style="font-size:26px">Not sure which one?</h2>
+    <p>On the computer, press <b>Windows key + Pause</b>, or open <b>Settings → System → About</b>. Look at <b>System type</b>: “64-bit operating system” means 64-bit. If it says 32-bit, use the 32-bit installer.</p>
+    <h2 style="font-size:26px">Installing</h2>
+    <ol>
+      <li>Open the downloaded file <b>AswMedicarePro_Setup</b>.</li>
+      <li>If Windows shows “Windows protected your PC”, click <b>More info → Run anyway</b>.</li>
+      <li>Follow the setup, then open ASW MEDICARE PRO from the desktop icon.</li>
+      <li>Fill the first-start setup: doctor, clinic, paper size, charges and backup folder.</li>
+    </ol>
+    <p>When you're ready to buy, go to <a href="buy.html">Buy licence</a>.</p>
+  </div>
+</div></section>
+
+<footer class="band foot" style="padding-block:34px"><div class="wrap">
+  <div><b style="color:#fff">ASW MEDICARE PRO</b> · version <span data-ver></span><br>© <span data-year></span></div>
+  <div>Support: <a data-email href="#"></a></div>
+  <div><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></div>
+</div></footer>
+<script src="site.js"></script>
+<script>
+{
+document.getElementById("d64").href=SITE.download64;
+document.getElementById("d32").href=SITE.download32;
+const c=load("asw_customer");
+if(c&&c.name){const p=document.getElementById("hi");p.style.display="block";p.textContent="Thank you, "+c.name+". We've noted your trial request for "+c.clinic+".";}
+}
+</script>
+</body>
+</html>

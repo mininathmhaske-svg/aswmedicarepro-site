@@ -1,0 +1,58 @@
+/* VOICE: calm, clinical, trustworthy - written by a doctor for doctors
+   IDEA: the A5 prescription pad - paper sheets on a deep teal desk
+   PICTURE: the software window with a printed A5 prescription sliding out
+   COLOUR: deep teal #17565c, paper white #fbfaf6, marigold accent #f2b630
+   TYPE: Figtree headings, Inter body; LAYOUT: full-width bands, 1180px content */
+:root{color-scheme:light;--teal:#17565c;--teal2:#0f3f44;--paper:#fbfaf6;--card:#fff;--ink:#16292b;--mute:#566a6c;--line:#dfe5e3;--gold:#f2b630;--ok:#1d7a4c;--bad:#b3261e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Figtree,Inter,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800}h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}h3{font-size:19px;font-weight:700}
+p{margin:0 0 1em}a{color:var(--teal)}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.mute{color:var(--mute)}.small{font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--teal2);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 18px Figtree,sans-serif;letter-spacing:.02em}
+.brand img{width:34px;height:34px}
+.nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.nav a{color:#d9ecea;text-decoration:none;font-size:15px;padding:8px 0}
+.nav a:hover{color:#fff}
+@media(max-width:760px){.nav .hide-s{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:10px;border:2px solid transparent;font:700 16px Figtree,Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.gold{background:var(--gold);color:#2b2100}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none}
+
+/* forms */
+.form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,34px);box-shadow:0 10px 30px rgba(15,63,68,.08)}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.field input,.field select{width:100%;min-height:46px;font:16px Inter,sans-serif;padding:10px 12px;border:1.5px solid #c9d3d1;border-radius:9px;background:#fff;color:var(--ink)}
+.field .hint{font-size:13.5px;color:var(--mute);margin-top:4px}
+.field .err{font-size:13.5px;color:var(--bad);margin-top:4px;display:none}
+.field.bad input,.field.bad select{border-color:var(--bad)}.field.bad .err{display:block}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+@media(max-width:600px){.row2{grid-template-columns:minmax(0,1fr)}}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;margin:6px 0 16px}
+.check input{width:22px;height:22px;flex:none;margin-top:1px}
+.note{background:#fff7e0;border:1px solid #f0d998;border-radius:10px;padding:12px 14px;font-size:15px}
+.okbox{background:#e8f5ee;border:1px solid #b8dcc7;border-radius:10px;padding:12px 14px}
+
+/* footer */
+.foot{background:var(--teal2);color:#c9dedb;font-size:14.5px}
+.foot a{color:#fff}
+.foot .wrap{display:flex;gap:14px 32px;flex-wrap:wrap;justify-content:space-between}
+.page-head{background:var(--teal);color:#fff;padding:clamp(30px,5vw,56px) max(5vw,16px)}
+.page-head p{color:#d6ebe8;max-width:640px}
+.doc{max-width:780px;margin:0 auto}.doc h2{font-size:24px;margin-top:1.4em}
