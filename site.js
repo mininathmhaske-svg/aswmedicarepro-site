@@ -3,8 +3,8 @@ const SITE = {
   // Paste your Google Apps Script "Web app" URL here (see SETUP.txt, step 2)
   sheetUrl: "PASTE_YOUR_APPS_SCRIPT_URL_HERE",
   // Trial installers (GitHub release files — see SETUP.txt, step 3)
-  download64: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup_x64.exe",
-  download32: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup_x86.exe",
+  download64: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup.exe",
+  download32: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup_32bit.exe",
   version: "1.3.4",
   email: "aswmedicareprosupport@gmail.com",
   prices: { "6m": 5999, "1y": 9999 },
