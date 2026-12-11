@@ -5,7 +5,7 @@ const SITE = {
   // Trial installers (GitHub release files — see SETUP.txt, step 3)
   download64: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup.exe",
   download32: "https://github.com/mininathmhaske-svg/asw-medicare-updates/releases/latest/download/AswMedicarePro_Setup_32bit.exe",
-  version: "1.3.4",
+  version: "1.3.6",
   email: "aswmedicareprosupport@gmail.com",
   prices: { "6m": 5999, "1y": 9999 },
   reception: { "6m": 999, "1y": 1999 }
