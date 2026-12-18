@@ -27,7 +27,6 @@
 .how{max-width:820px}.how li{margin:6px 0}
 @media(max-width:700px){.dl{grid-template-columns:minmax(0,1fr)}}</style>
 <section class="band"><div class="wrap">
-  <p id="hi" class="okbox" style="display:none"></p>
   <p class="note" style="margin-bottom:20px"><b>Windows may show a blue screen: “Windows protected your PC”.</b> This is normal for new software and does not mean the file is harmful. Click <b>More info</b>, then click <b>Run anyway</b> to continue the installation.</p>
   <div class="dl">
     <div class="form"><h3>Most computers</h3><div class="big">64-bit</div><p class="mute small">Windows 10 / 11, 64-bit</p><a class="btn teal" id="d64" href="#">Download 64-bit</a></div>
@@ -54,12 +53,11 @@
   <div><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></div>
 </div></footer>
 <script src="site.js"></script>
+<script>{const c=load("asw_terms"); if(!c||c.agreed_terms!=="yes") location.replace("trial.html");}</script>
 <script>
 {
 document.getElementById("d64").href=SITE.download64;
 document.getElementById("d32").href=SITE.download32;
-const c=load("asw_customer");
-if(c&&c.name){const p=document.getElementById("hi");p.style.display="block";p.textContent="Thank you, "+c.name+". We've noted your trial request for "+c.clinic+".";}
 }
 </script>
 </body>

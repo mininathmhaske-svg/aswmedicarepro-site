@@ -28,39 +28,44 @@
     <a class="btn gold" href="trial.html" style="min-height:40px;padding:6px 16px">Free trial</a>
   </nav>
 </div></header>
-<section class="page-head"><div class="wrap"><h1>Request your free 15-day trial</h1><p>Tell us about your clinic. The download links for 32-bit and 64-bit Windows open right after this form.</p></div></section>
+<section class="page-head"><div class="wrap"><h1>Free 15-day trial</h1><p>Accept the terms and download – no form to fill. Every feature for 15 days.</p></div></section>
 
-<style>.tw{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:32px;align-items:start}
-.side-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}.side-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
-@media(max-width:860px){.tw{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="band"><div class="wrap tw">
+<style>.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ways .form h2{margin:0 0 6px;font:800 22px Figtree,sans-serif}.ways ul{margin:8px 0 14px;padding-left:18px}.ways li{margin:4px 0}
+.ms-badge img{height:58px;width:auto;display:block}
+.soon .ms-badge{display:inline-block;opacity:.45;filter:grayscale(1);cursor:not-allowed}
+.pill{display:inline-block;vertical-align:middle;background:var(--gold);color:#2b2100;font:700 13px Figtree,sans-serif;padding:3px 12px;border-radius:20px;margin-left:6px}
+.side-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.side-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+@media(max-width:860px){.ways,.side-list{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band"><div class="wrap ways">
   <form class="form" id="f" novalidate>
-
-      <div class="row2">
-        <div class="field"><label for="name">Doctor's full name</label><input id="name" name="name" data-rule="min2" autocomplete="name" placeholder="Dr. ..."><div class="err">Please enter your name.</div></div>
-        <div class="field"><label for="clinic">Clinic / hospital name</label><input id="clinic" name="clinic" data-rule="min2" autocomplete="organization"><div class="err">Please enter the clinic name.</div></div>
-      </div>
-      <div class="row2">
-        <div class="field"><label for="reg">Medical registration number</label><input id="reg" name="reg" data-rule="min2"><div class="hint">As given by your state medical council.</div><div class="err">Please enter your registration number.</div></div>
-        <div class="field"><label for="city">Town / city</label><input id="city" name="city" autocomplete="address-level2"><div class="hint">Optional</div></div>
-      </div>
-      <div class="row2">
-        <div class="field"><label for="wa">WhatsApp number</label><input id="wa" name="whatsapp" data-rule="mobile" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile"><div class="err">Please enter a valid 10-digit mobile number.</div></div>
-        <div class="field"><label for="email">E-mail address</label><input id="email" name="email" type="email" data-rule="email" autocomplete="email"><div class="err">Please enter a valid e-mail address.</div></div>
-      </div>
-
-      <label class="check"><input type="checkbox" id="agree" data-rule="tick"><span>I agree to the <a href="terms.html" target="_blank">terms</a> and <a href="privacy.html" target="_blank">privacy policy</a>, and to receive trial and update messages on WhatsApp / e-mail.</span></label>
-      <div class="field" style="margin:-10px 0 10px"><div class="err">Please tick to continue.</div></div>
-      <button class="btn gold" id="go" type="submit" style="width:100%">Continue to download</button>
-      <p class="small mute" style="margin:12px 0 0">Your details are used only to support your trial and licence.</p>
+    <h2>Download from this website <span class="small mute">(available now)</span></h2>
+    <ul>
+      <li>Installer file for 64-bit or 32-bit Windows</li>
+      <li>One-click updates from inside the app</li>
+    </ul>
+    <label class="check"><input type="checkbox" id="agree" data-rule="tick"><span>I have read and agree to the <a href="terms.html" target="_blank">Terms of use</a> (licence, medical responsibility, data and backups) and the <a href="privacy.html" target="_blank">Privacy policy</a>. <b>Required</b></span></label>
+    <div class="field" style="margin:-10px 0 10px"><div class="err">Please read and accept the terms to download.</div></div>
+    <button class="btn gold" id="go" type="submit" style="width:100%">Continue to download</button>
   </form>
-  <ul class="side-list">
+  <div class="form soon">
+    <h2>Microsoft Store <span class="pill">Coming soon</span></h2>
+    <ul>
+      <li>No “Windows protected your PC” warning</li>
+      <li>Updates install automatically</li>
+      <li>Windows 10 / 11, 64-bit and 32-bit</li>
+    </ul>
+    <span class="ms-badge" aria-disabled="true" title="Coming soon on the Microsoft Store">
+      <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store – coming soon"></span>
+    <p class="small mute" style="margin:12px 0 0">ASW MEDICARE PRO is being checked by Microsoft. Until it appears in the Store, please download it from this website – it is the same full software.</p>
+  </div>
+</div>
+<div class="wrap" style="margin-top:24px"><ul class="side-list">
     <li><b>15 days, every feature</b><br><span class="mute">No card, no payment for the trial.</span></li>
-    <li><b>Windows 10 / 11</b><br><span class="mute">32-bit and 64-bit installers. At least 4 GB RAM.</span></li>
+    <li><b>Windows 10 / 11</b><br><span class="mute">32-bit and 64-bit. At least 4 GB RAM.</span></li>
     <li><b>Works offline</b><br><span class="mute">Your data stays on your computer, encrypted.</span></li>
-    <li><b>Help when you need it</b><br><span class="mute">Built-in Help screen and user manual, plus e-mail support.</span></li>
-  </ul>
-</div></section>
+    <li><b>Help when you need it</b><br><span class="mute">Built-in Help and user manual, plus e-mail support.</span></li>
+</ul></div></section>
 
 <footer class="band foot" style="padding-block:34px"><div class="wrap">
   <div><b style="color:#fff">ASW MEDICARE PRO</b> · version <span data-ver></span><br>© <span data-year></span></div>
@@ -71,16 +76,15 @@
 <script>
 {
 const f=document.getElementById("f");
-f.addEventListener("submit",async e=>{
+f.addEventListener("submit",e=>{
   e.preventDefault();
-  if(!check(f)) return;
-  const b=document.getElementById("go"); b.disabled=true; b.textContent="Please wait…";
-  const d=Object.fromEntries(new FormData(f)); d.type="TRIAL";
-  save("asw_customer",d);
-  await Promise.race([sendToSheet(d),new Promise(r=>setTimeout(r,4000))]);
+  const ok=document.getElementById("agree").checked;
+  f.querySelector(".field").classList.toggle("bad",!ok);
+  if(!ok) return;
+  save("asw_terms",{agreed_terms:"yes",agreed_at:new Date().toISOString()});
+  sendToSheet({type:"TRIAL-DOWNLOAD",agreed_terms:"yes"});
   location.href="download.html";
 });
-const old=load("asw_customer"); if(old) for(const k in old){const i=f.elements[k]; if(i&&i.type!=="checkbox") i.value=old[k];}
 }
 </script>
 </body>
