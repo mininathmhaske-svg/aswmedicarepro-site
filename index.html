@@ -104,7 +104,7 @@
   <div class="wrap">
     <div>
       <h1>Your clinic's prescription, printed in under a minute</h1>
-      <p class="lead">ASW MEDICARE PRO is OPD and day-care software for Windows, made by a practising family doctor. It covers patients, prescriptions, bills, day care, letters and staff on one computer, and works without internet.</p>
+      <p class="lead">ASW MEDICARE PRO is OPD, day care and IPD software for Windows, made by a practising family doctor. It covers patients, prescriptions, bills, beds, letters and staff on one computer, and works without internet.</p>
       <div class="ctas">
         <a class="btn gold" href="trial.html">Start free 15-day trial</a>
         <a class="btn ghost" href="#pricing">See prices</a>
@@ -169,8 +169,8 @@
 @media(max-width:600px){.feat-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="features"><div class="wrap">
-  <h2>Everything a small clinic does in a day</h2>
-  <p class="mute" style="max-width:680px">Built and tested in a working village clinic, so it follows how OPD and day care actually run: examine, investigate, prescribe, bill and follow up.</p>
+  <h2>Everything a clinic or small hospital does in a day</h2>
+  <p class="mute" style="max-width:680px">Built and tested in a working village clinic, so it follows how a clinic actually runs: examine, investigate, prescribe, admit, bill and follow up. Choose OPD + day care, or OPD + day care + IPD.</p>
   <div class="feat-grid" id="feats"></div>
 </div></section>
 
@@ -247,17 +247,22 @@
 {
 const ico=p=>`<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#e2f0ee"/><g fill="none" stroke="#17565c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${p}</g></svg>`;
 const F=[
- ["Prescriptions in seconds",'<path d="M13 10h10l5 5v15H13z"/><path d="M17 20h7M17 25h5"/>',["Predictive typing for C/O, O/E, diagnosis, advice and drugs","Your usual dose fills itself; 1-0-1, ml, drops, injections with route","Templates for common diseases; repeat last visit","A5 or any paper size, black &amp; white; English / मराठी / हिंदी food instructions"]],
- ["Day care / IPD",'<path d="M9 27V14M9 22h22v5M14 19h6"/><circle cx="14" cy="17" r="2"/>',["OPD | Day care | IPD: set your clinic as 12-hour or 24-hour","Injections, saline and nebulisation sheet","Discharge card with day-care and take-home treatment","24-hour clinics: IPD sheet, vitals chart, bed board, advance and final bill by room and days","IPD setup on one page: rooms, beds, charges, usual advance and dose times","IPD doses: first dose at any admission hour, your own round times, staff chart to print","IPD papers: investigation slip, operation notes and discharge check"]],
- ["Billing &amp; dues",'<rect x="10" y="12" width="20" height="16" rx="2"/><path d="M10 17h20M15 23h4"/>',["Your own service charges: separate rates for OPD, day care and IPD","UPI QR on bills, financial-year bill numbers","Due list, concession and charity patients","Daily to yearly cash reports and expenses"]],
- ["Patient records &amp; letters",'<circle cx="20" cy="15" r="4"/><path d="M12 29c1-5 4-7 8-7s7 2 8 7"/>',["Patient numbers from 1, quick name search","Visit history, vitals trend, dues alerts and an allergy reminder for common brands (also names written in Marathi / Hindi)","Certificates, referral letters, lab report import","Save PDF and WhatsApp from every print preview; export contact lists"]],
- ["Clinic management",'<path d="M12 28V18M20 28V12M28 28v-7"/>',["Staff manager: attendance, salary, advances, loans","Stock register for consumables with WhatsApp orders","Medicines prescribed report by brand","Reception computer over LAN (add-on)"]],
- ["Safe &amp; up to date",'<path d="M20 10l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10v-6z"/><path d="M16.5 20l2.5 2.5 4.5-5"/>',["Encrypted backups to pen drive or Google Drive, restore test","Login with recovery PIN","HPR, HFR and ABHA ID fields","One-click updates from inside the app, on 64-bit and 32-bit Windows"]]
+ ["Prescriptions in seconds",'<path d="M13 10h10l5 5v15H13z"/><path d="M17 20h7M17 25h5"/>',["Predictive typing for C/O, O/E, diagnosis, advice and drugs","Your usual dose, food time and days fill in by themselves; quantity is worked out","Templates for common diseases; repeat last visit; voice typing","A5 or any paper size, plain paper or your printed pad; English / मराठी / हिंदी food instructions"]],
+ ["Safety reminders",'<path d="M20 10l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10v-6z"/><path d="M16.5 20l2.5 2.5 4.5-5"/>',["Allergy warning by what is in the medicine, for common brands; also reads allergies written in Marathi / Hindi","Common drug interactions, and the same salt in two medicines","Your own maximum dose per day for a medicine","Drug allergy card for the patient to keep"]],
+ ["Investigations &amp; follow-up",'<circle cx="18" cy="18" r="6"/><path d="M23 23l6 6"/>',["Lab, X-ray, USG, CT / MRI slip with the centre's name and address","Patients sent for tests stay on today's list as Waiting opinion","Reminder for patients who did not come back","BP, pulse, SpO2 and sugar readings over days, with graph and print"]],
+ ["Day care",'<path d="M20 10c4 6 6 8.500 6 12a6 6 0 0 1-12 0c0-3.500 2-6 6-12z"/>',["Injections, saline and nebulisation sheet","Repeat the same treatment on the next day","Bill by day, or one final bill for the full course","Discharge card with day-care and take-home treatment"]],
+ ["IPD for 24-hour clinics",'<path d="M9 27V14M9 22h22v5M14 19h6"/><circle cx="14" cy="17" r="2"/>',["IPD setup on one page: rooms, beds, charges, usual advance and dose times","Bed board, admission steps, consent and advance","Dose schedule from any admission hour, vitals chart, and papers for the staff to fill","Doctor rounds, nursing notes, oxygen, operation notes and lab results","Final bill by room, days and services given; discharge check, summary and insurance papers"]],
+ ["Billing &amp; dues",'<rect x="10" y="12" width="20" height="16" rx="2"/><path d="M10 17h20M15 23h4"/>',["Your own charges: separate for OPD, day care and IPD","UPI QR on bills, financial-year bill numbers, refunds and cancelled bills","Due list with WhatsApp reminders; concession and charity patients","Daily to yearly cash reports, expenses and Form 25 daily case register"]],
+ ["Patient records &amp; letters",'<circle cx="20" cy="15" r="4"/><path d="M12 29c1-5 4-7 8-7s7 2 8 7"/>',["Quick search by name, mobile or number; import an old list from Excel","Visit history, lab reports, vaccination and vitals trend","Certificates, referral letters and discharge cards","Save PDF or WhatsApp from every print preview; reprint old papers any time"]],
+ ["Clinic management",'<path d="M12 28V18M20 28V12M28 28v-7"/>',["Staff: attendance, salary, advances and loans","Stock register, emergency medicines with expiry warning, equipment list","Medicines prescribed report by brand","Second doctor, and a reception computer over LAN (add-on)"]],
+ ["Safe &amp; easy to use",'<rect x="12" y="18" width="16" height="11" rx="2"/><path d="M15 18v-3a5 5 0 0 1 10 0v3"/>',["Encrypted automatic backups to pen drive or Google Drive, with restore test","Password, recovery PIN and automatic screen lock","First-day guide and Ask help inside the app; HPR, HFR and ABHA ID fields","New version message and one-click update, on 64-bit and 32-bit Windows"]]
 ];
 document.getElementById("feats").innerHTML=F.map(f=>`<div class="feat">${ico(f[1])}<h3>${f[0]}</h3><ul>${f[2].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 const Q=[
  ["Does it need internet?","No. Everything works offline on your computer. Internet is only used if you choose to share on WhatsApp, back up to Google Drive or download an update."],
  ["Which computer do I need?","Any Windows 10 or Windows 11 PC or laptop, 32-bit or 64-bit, with at least 4 GB RAM. Any A5/A4 printer works; black &amp; white is fine."],
+ ["My clinic has no beds. Will IPD come in my way?","No. In the first setup do not choose IPD, and the IPD screens are not shown. You can add IPD later in Settings."],
+ ["Does it decide the treatment?","No. Allergy, interaction and dose messages are reminders for common medicines only, and they may not find everything. The doctor always checks and decides."],
  ["Is the trial limited?","No. The 15-day trial has every feature. Data you enter during the trial stays when you activate your licence."],
  ["How do I get my licence key?","Send a licence request from the app (WhatsApp / SMS) or from Buy licence on this website. We send the payment details on WhatsApp, and after payment your key comes on WhatsApp and e-mail."],
  ["Can I move the licence to a new computer?","Yes. Take a backup, install on the new PC, restore it and request a licence transfer through support."],
