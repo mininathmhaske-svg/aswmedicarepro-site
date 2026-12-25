@@ -13,12 +13,14 @@ const SITE = {
 /* ======================================================================= */
 
 function sendToSheet(data){
-  // Saves a form to your Google Sheet. Never blocks the customer if it fails.
-  if(!SITE.sheetUrl || SITE.sheetUrl.indexOf("http")!==0) return Promise.resolve();
+  // Saves a form to your Google Sheet. Answers true only when Google replies "ok" (the row is saved), else false.
+  if(!SITE.sheetUrl || SITE.sheetUrl.indexOf("http")!==0) return Promise.resolve(false);
   const body = new URLSearchParams(data);
   body.append("page", location.pathname);
   body.append("time", new Date().toLocaleString("en-IN"));
-  return fetch(SITE.sheetUrl,{method:"POST",mode:"no-cors",body}).catch(()=>{});
+  const stop = new AbortController(), timer = setTimeout(()=>stop.abort(), 30000);
+  return fetch(SITE.sheetUrl,{method:"POST",body,keepalive:true,signal:stop.signal})
+    .then(r=>r.ok?r.text():"").then(t=>t.trim()==="ok").catch(()=>false).finally(()=>clearTimeout(timer));
 }
 function check(form){
   let ok = true, first = null;
@@ -41,5 +43,7 @@ function load(key){ try{ return JSON.parse(sessionStorage.getItem(key)||"null");
 document.addEventListener("DOMContentLoaded",()=>{
   document.querySelectorAll("[data-email]").forEach(a=>{a.textContent=SITE.email;a.href="mailto:"+SITE.email;});
   document.querySelectorAll("[data-ver]").forEach(e=>e.textContent=SITE.version);
+  // "open this page on your clinic computer": phones and tablets only
+  if(/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)) document.querySelectorAll("[data-phone]").forEach(e=>e.hidden=false);
   document.querySelectorAll("[data-year]").forEach(e=>e.textContent=new Date().getFullYear());
 });
