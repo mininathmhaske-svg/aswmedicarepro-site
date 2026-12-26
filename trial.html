@@ -38,8 +38,6 @@
 <style>.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .ways .form h2{margin:0 0 6px;font:800 22px Figtree,sans-serif}.ways ul{margin:8px 0 14px;padding-left:18px}.ways li{margin:4px 0}
 .ms-badge img{height:58px;width:auto;display:block}
-.soon .ms-badge{display:inline-block;opacity:.45;filter:grayscale(1);cursor:not-allowed}
-.pill{display:inline-block;vertical-align:middle;background:var(--gold);color:#2b2100;font:700 13px Figtree,sans-serif;padding:3px 12px;border-radius:20px;margin-left:6px}
 .side-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.side-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 @media(max-width:860px){.ways,.side-list{grid-template-columns:minmax(0,1fr)}}</style>
 <section class="band"><div class="wrap"><p class="note" data-phone hidden style="margin:0 0 20px"><b>This is Windows software.</b> Please open this page on your clinic computer: <b>aswmedicarepro.in</b></p></div><div class="wrap ways">
@@ -53,16 +51,17 @@
     <div class="field" style="margin:-10px 0 10px"><div class="err">Please read and accept the terms to download.</div></div>
     <button class="btn gold" id="go" type="submit" style="width:100%">Continue to download</button>
   </form>
-  <div class="form soon">
-    <h2>Microsoft Store <span class="pill">Coming soon</span></h2>
+  <div class="form">
+    <h2>Microsoft Store <span class="small mute">(available now)</span></h2>
     <ul>
       <li>No “Windows protected your PC” warning</li>
       <li>Updates install automatically</li>
       <li>Windows 10 / 11, 64-bit and 32-bit</li>
     </ul>
-    <span class="ms-badge" aria-disabled="true" title="Coming soon on the Microsoft Store">
-      <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store – coming soon"></span>
-    <p class="small mute" style="margin:12px 0 0">ASW MEDICARE PRO is being checked by Microsoft. Until it appears in the Store, please download it from this website – it is the same full software.</p>
+    <a class="ms-badge" href="https://apps.microsoft.com/detail/9n1qbl1bsv0h?hl=en-IN&amp;gl=IN" target="_blank" rel="noopener" style="display:inline-block">
+      <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download ASW MEDICARE PRO from the Microsoft Store"></a>
+    <p style="margin:14px 0 0"><a class="btn teal" href="https://apps.microsoft.com/detail/9n1qbl1bsv0h?hl=en-IN&amp;gl=IN" target="_blank" rel="noopener" style="width:100%">Open in Microsoft Store</a></p>
+    <p class="small mute" style="margin:12px 0 0">The same full software with the same 15-day trial. By installing it you agree to the <a href="terms.html" target="_blank">Terms of use</a> and the <a href="privacy.html" target="_blank">Privacy policy</a>.</p>
   </div>
 </div>
 <div class="wrap" style="margin-top:24px"><ul class="side-list">
